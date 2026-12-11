@@ -13,7 +13,7 @@ Computer Engineering undergrad at **K J Somaiya Institute of Technology** workin
 | **[dockflight](https://github.com/Faizaanp/dockflight)** | Pre-flight OCI image-contract checker for Docker Compose (no layer pulls or Docker daemon) | Go, OCI, GitHub Actions |
 | **[dustq](https://github.com/Faizaanp/dustq)** | Zeroth-order activation-perturbation pretraining under 1.58-bit quantization | PyTorch, Python |
 | **[bitnet-lora-ablation](https://github.com/Faizaanp/bitnet-lora-ablation)** | LoRA rank/module/LR ablation on native 1.58-bit BitNet-2B for Text-to-SQL (ICINCDS '26) | PyTorch, PEFT, Transformers |
-| **[compiler](https://github.com/Faizaanp/compiler)** | Solo C-subset compiler targeting x86-64 assembly | Python, x86-64 |
+| **[compiler](https://github.com/Faizaanp/compiler)** | C-subset compiler targeting x86-64 assembly | Python, x86-64 |
 
 **Tech:** Python · Go · TypeScript · Rust · C++ · PyTorch · ONNX Runtime · Docker · React · PostgreSQL
 
