@@ -1,5 +1,3 @@
-### Hi, I'm Faizaan Pochi
-
 Computer Engineering undergrad at **K J Somaiya Institute of Technology** working on **low-bit LLMs (1.58-bit BitNet)**, **edge ML**, and **developer/systems tooling**.
 
 #### Highlights
