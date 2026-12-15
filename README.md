@@ -1,4 +1,4 @@
-I compress things until they stop working, then try to figure out how much smaller I can make them.
+Hi there, 
 
 #### Open Source
 
